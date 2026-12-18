@@ -20,11 +20,11 @@ Luleå, Sweden · [LinkedIn](https://www.linkedin.com/in/deborah-aittokallio-75b
 
 ## Education
 
-M.Sc. in Engineering, Applied Artificial Intelligence (300 ECTS), Luleå University of Technology (2022 – present) · specialisation Industrial AI
+M.Sc. in Engineering, Applied Artificial Intelligence (300 ECTS), Luleå University of Technology (2022 – expected June 2028) · specialisation Industrial AI
 
 ## Selected projects
 
-- **[Prognostics on NASA C-MAPSS](https://github.com/debis003/d7017b-assignment4):** anomaly detection, diagnosis and remaining-useful-life prediction for turbofan engines, best RMSE 13.8 cycles.
+- **[Prognostics on NASA C-MAPSS](https://github.com/debis003/prognostics-anomaly-detection-rul-cmapss):** anomaly detection, diagnosis and remaining-useful-life prediction for turbofan engines, best RMSE 13.8 cycles.
 - **[P300 brain-computer interface](https://github.com/pcf03/Hackathon):** BR41N.IO hackathon, EEG classification for a P300 speller, mean AUC 0.92 over five subjects.
 - **[Hate-speech detection](https://github.com/debis003/Hate-Speech-Detection-with-RoBERTa-and-NLP-D7047E-):** RoBERTa fine-tuned on HASOC 2019 with adversarial training, 0.86 F1.
 - **[TradingJournal](https://github.com/debis003/TradingJournal-Documentation):** local-first trading journal with a live demo and a desktop app (Next.js, Tauri).
